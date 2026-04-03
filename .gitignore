@@ -39,3 +39,7 @@ Thumbs.db
 *.crx
 *.pem
 *.zip
+
+.DS_Store
+logs/
+*.zip
