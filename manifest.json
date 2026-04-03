@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "GitHub Search Builder",
-  "description": "Visual query builder for GitHub's advanced search — build complex queries with dropdowns, date pickers, and presets instead of typing syntax manually.",
+  "description": "Visual query builder for GitHub search. Use dropdowns, date pickers, and presets instead of typing syntax.",
   "version": "1.0.0",
   "icons": {
     "16": "icons/icon-16.png",
