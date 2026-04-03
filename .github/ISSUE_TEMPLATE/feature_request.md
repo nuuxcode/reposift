@@ -1,6 +1,6 @@
 ---
 name: Feature Request
-about: Suggest an idea for GitHub Search Builder
+about: Suggest an idea for RepoSift
 title: "[Feature] "
 labels: enhancement
 assignees: ''

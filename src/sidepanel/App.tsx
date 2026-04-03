@@ -42,7 +42,7 @@ export function App() {
       {/* Header */}
       <div className="shrink-0 px-3 pt-3 pb-2 border-b border-gh-border bg-gh-surface">
         <div className="flex items-center justify-between mb-2">
-          <h1 className="text-sm font-semibold text-gh-text">GitHub Search Builder</h1>
+          <h1 className="text-sm font-semibold text-gh-text">RepoSift</h1>
           <button
             onClick={resetAll}
             className="text-xs text-gh-text-muted hover:text-gh-red transition-colors"

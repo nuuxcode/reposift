@@ -1,12 +1,12 @@
-# Contributing to GitHub Search Builder
+# Contributing to RepoSift
 
 Thanks for your interest in contributing! Here's how to get started.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/nuuxcode/github-search-builder.git
-cd github-search-builder
+git clone https://github.com/nuuxcode/reposift.git
+cd reposift
 npm install
 npm run build
 ```

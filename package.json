@@ -1,5 +1,5 @@
 {
-  "name": "github-search-builder",
+  "name": "reposift",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,11 +8,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nuuxcode/github-search-builder.git"
+    "url": "https://github.com/nuuxcode/reposift.git"
   },
-  "homepage": "https://github.com/nuuxcode/github-search-builder",
+  "homepage": "https://github.com/nuuxcode/reposift",
   "bugs": {
-    "url": "https://github.com/nuuxcode/github-search-builder/issues"
+    "url": "https://github.com/nuuxcode/reposift/issues"
   },
   "keywords": [
     "chrome-extension",
