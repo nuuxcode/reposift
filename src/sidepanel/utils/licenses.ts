@@ -1,0 +1,17 @@
+export const licenses = [
+  { value: 'mit', label: 'MIT' },
+  { value: 'apache-2.0', label: 'Apache 2.0' },
+  { value: 'gpl-3.0', label: 'GPL 3.0' },
+  { value: 'gpl-2.0', label: 'GPL 2.0' },
+  { value: 'lgpl-3.0', label: 'LGPL 3.0' },
+  { value: 'bsd-2-clause', label: 'BSD 2-Clause' },
+  { value: 'bsd-3-clause', label: 'BSD 3-Clause' },
+  { value: 'mpl-2.0', label: 'Mozilla Public 2.0' },
+  { value: 'agpl-3.0', label: 'AGPL 3.0' },
+  { value: 'unlicense', label: 'Unlicense' },
+  { value: 'isc', label: 'ISC' },
+  { value: 'cc0-1.0', label: 'CC0 1.0' },
+  { value: 'wtfpl', label: 'WTFPL' },
+  { value: 'boost-1.0', label: 'Boost 1.0' },
+  { value: 'zlib', label: 'Zlib' },
+];
