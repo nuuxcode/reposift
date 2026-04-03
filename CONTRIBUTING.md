@@ -5,7 +5,7 @@ Thanks for your interest in contributing! Here's how to get started.
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/github-search-builder.git
+git clone https://github.com/nuuxcode/github-search-builder.git
 cd github-search-builder
 npm install
 npm run build

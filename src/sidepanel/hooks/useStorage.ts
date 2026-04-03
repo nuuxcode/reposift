@@ -1,8 +1,9 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 
 export function useStorage<T>(key: string, defaultValue: T) {
   const [value, setValue] = useState<T>(defaultValue);
   const [loading, setLoading] = useState(true);
+  const defaultRef = useRef(defaultValue);
 
   useEffect(() => {
     chrome.storage.sync.get(key, (result) => {
@@ -14,12 +15,12 @@ export function useStorage<T>(key: string, defaultValue: T) {
 
     const handleChange = (changes: Record<string, chrome.storage.StorageChange>, area: string) => {
       if (area === 'sync' && changes[key]) {
-        setValue((changes[key].newValue as T) ?? defaultValue);
+        setValue((changes[key].newValue as T) ?? defaultRef.current);
       }
     };
     chrome.storage.onChanged.addListener(handleChange);
     return () => chrome.storage.onChanged.removeListener(handleChange);
-  }, [key, defaultValue]);
+  }, [key]);
 
   const save = useCallback((newValue: T) => {
     setValue(newValue);

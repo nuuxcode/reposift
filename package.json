@@ -1,8 +1,27 @@
 {
   "name": "github-search-builder",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "Chrome extension that turns GitHub's advanced search syntax into visual controls",
+  "author": "Mounssif BOUHLAOUI <cv.bouhlaoui@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nuuxcode/github-search-builder.git"
+  },
+  "homepage": "https://github.com/nuuxcode/github-search-builder",
+  "bugs": {
+    "url": "https://github.com/nuuxcode/github-search-builder/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "github-search",
+    "developer-tools",
+    "browser-extension",
+    "productivity",
+    "manifest-v3"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/build.mjs",

@@ -29,9 +29,6 @@ GitHub's search is powerful but painful to use:
 
 A Chrome side panel that turns GitHub's search syntax into visual controls. Lives right next to the page -- no popups that close, no separate tabs.
 
-<!-- TODO: Add demo GIF here -->
-<!-- ![Demo](docs/demo.gif) -->
-
 **Before:** Type `language:python stars:>=100 created:>2026-03-26 pushed:>2026-03-30 archived:false topic:ai` from memory.
 
 **After:** Click Python, click "100" stars, pick "7 days", add "ai" topic. Hit search. Done.
@@ -74,13 +71,12 @@ Auto-saves your last 50 searches with timestamps. One-click re-run.
 
 ### Chrome Web Store
 
-<!-- TODO: Add Chrome Web Store link when published -->
 Coming soon.
 
 ### From Source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/github-search-builder.git
+git clone https://github.com/nuuxcode/github-search-builder.git
 cd github-search-builder
 npm install
 npm run build

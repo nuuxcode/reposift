@@ -8,7 +8,7 @@ interface ToggleGroupProps {
 export function ToggleGroup({ label, value, options, onChange }: ToggleGroupProps) {
   return (
     <div className="space-y-1.5">
-      <label className="text-gh-text-muted text-xs uppercase tracking-wide font-medium">{label}</label>
+      {label && <label className="text-gh-text-muted text-xs uppercase tracking-wide font-medium">{label}</label>}
       <div className="flex gap-1">
         {options.map((opt) => (
           <button

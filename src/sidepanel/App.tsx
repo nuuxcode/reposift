@@ -5,7 +5,8 @@ import { QueryBuilder } from './components/QueryBuilder';
 import { QueryPreview } from './components/QueryPreview';
 import { PresetList } from './components/PresetList';
 import { SavedSearches } from './components/SavedSearches';
-import { SearchHistory, addToHistory } from './components/SearchHistory';
+import { SearchHistory } from './components/SearchHistory';
+import { addToHistory } from './utils/history';
 
 type Tab = 'builder' | 'presets' | 'saved' | 'history';
 
